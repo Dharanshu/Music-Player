@@ -337,16 +337,28 @@ h5 {
     gap: 10rem;
   }
 
+  #song-duration::-webkit-slider-thumb {
+    height: 20px;
+    width: 20px;
+  }
+
+  #volume-range::-webkit-slider-thumb {
+    height: 20px;
+    width: 20px;
+  }
+
   .left {
     width: 385px;
-    height: 550px;
+    height: 385px;
+    margin-bottom: 5rem;
+    margin-top: 1rem;
   }
 
   .right {
     width: 385px;
-    height: 650px;
-    gap: 10px;
-    margin-top: -20rem;
+    height: 385px;
+    gap: 7px;
+    margin-top: -19rem;
   }
 
   .volume-div {
